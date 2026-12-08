@@ -1,0 +1,12 @@
+Python is a simple and easy programming language used to create websites, games, software, and applications.
+
+    Created by Guido van Rossum.
+
+    Released in 1991.
+
+    Easy to learn and understand.
+
+    Free to use.
+
+    Used in AI, web development, and data science.
+

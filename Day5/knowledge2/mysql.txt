@@ -1,0 +1,11 @@
+MySQL is a database management system used to store, manage, and retrieve data.
+
+    Developed by MySQL AB.
+
+    Easy to use.
+
+    Free and open-source.
+
+    Uses SQL language.
+
+    Used to manage data in websites and applications.

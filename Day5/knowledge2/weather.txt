@@ -1,0 +1,11 @@
+Weather in Nagpur 🌤️
+
+    Weather is the condition of the atmosphere.
+
+    It includes temperature, rainfall, wind and humidity.
+
+    Weather can be sunny, rainy, cloudy or windy.
+
+    Today's weather in Nagpur is hazy and sunny.
+
+    The temperature is around 30°C.

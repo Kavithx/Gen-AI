@@ -1,0 +1,11 @@
+Machine Learning (ML) is a part of Artificial Intelligence that helps computers learn from data and make decisions without being directly programmed.
+
+    Helps computers learn automatically.
+
+    Uses data to make predictions.
+
+    Improves with experience.
+
+    Used in face recognition, YouTube, and Google.
+
+    Helps in AI and automation.

@@ -1,0 +1,10 @@
+   Python is a popular, high-level programming language.
+
+    It is easy to learn, read, and understand.
+
+    It is used to develop websites, applications, and software.
+
+    Python is widely used in AI, machine learning, and data science.
+
+    It is free, open-source, and beginner-friendly.
+
